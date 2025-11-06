@@ -1,0 +1,22 @@
+{
+    "name": "cesar/template",
+    "autoload": {
+        "psr-4": {
+            "app\\": "app/"
+        }
+    },
+    "scripts": {
+        "server":"php -S localhost:8000 -t public"
+    },
+        
+    "authors": [
+        {
+            "name": "Cesar Cattani",
+            "email": "suporte@kitsites.com"
+        }
+    ],
+    "require": {},
+    "config": {
+        "process-timeout":0
+    }
+}
